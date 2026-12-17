@@ -15,10 +15,30 @@
             height: 100vh;
             border: none;
         }
+        dialog {
+            border: none;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            font-family: sans-serif;
+        }
     </style>
     <title>Cocoa Signup</title>
 </head>
 <body>
     <iframe src="https://forms.hackclub.com/sign-up-for-cocoa" width="100vw" height="100vh" frameborder="0"></iframe>
+
+    <dialog id="welcomePopup">
+        <h2>Welcome!</h2>
+        <p>To signup for Cocoa Waretown, Click "Add" and search for "Waretown".</p>
+        <p>See you in January!</p>
+        <button onclick="document.getElementById('welcomePopup').close()">Close</button>
+    </dialog>
+    <script>
+        window.addEventListener("load", () => {
+            document.getElementById("welcomePopup").showModal();
+        });
+    </script>
+
 </body>
 </html>
