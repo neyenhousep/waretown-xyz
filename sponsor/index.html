@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../style.css">
+    <title>Cocoa Waretown Sponsorship Guide</title>
+    <link rel="icon" type="image/png" href="../cocoa-waretown.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div id="pdf-box" style="width: 100%;"></div>
+<script src="https://acrobatservices.adobe.com/view-sdk/viewer.js"></script>
+<script>
+  document.addEventListener("adobe_dc_view_sdk.ready", () => {
+    const view = new AdobeDC.View({ clientId: "d080feecbb6b41aa81ee4922f9411525", divId: "pdf-box" });
+    view.previewFile({ content: { location: { url: "./Cocoa Waretown Sponsorship Guide.pdf" } }, metaData: { fileName: "doc.pdf" } }, { embedMode: "IN_LINE" });
+  });
+</script>
+</body>
+</html>
